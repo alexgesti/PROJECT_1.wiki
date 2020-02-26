@@ -13,7 +13,7 @@
 | [046 Game Over](https://github.com/alexgesti/PROJECT_1/blob/master/AUDIO/Music/9.%23046%20Game%20Over.ogg) | |
 | [034 Unused](https://github.com/alexgesti/PROJECT_1/blob/master/AUDIO/Music/10.%23034%20Unused.ogg) | |
 
- ### SFX
+ ## SFX
 | Effects       | Events that fire them |
 | ------------- | -------------         |
 | [#001 Credit](https://github.com/alexgesti/PROJECT_1/blob/master/AUDIO/SFX/%23001%20Credit.wav)   | Content Cell          |

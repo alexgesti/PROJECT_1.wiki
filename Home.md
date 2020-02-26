@@ -37,4 +37,18 @@ The story is about saving the land from King Scorch, that cursed the protagonist
 + ### [Design]()
 + ### [UI]()
 + ### [Audio]()
-+ ### [Art]()
+
+| Name of the track  | Screenshot of the area where it plays |
+| ------------------ | ------------------------------------- |
+| 032 Start      | Content Cell                          |
+| 035 Yukidama-Ondo (Stage 1, 3)       |                           |
+| 036 Yukida-March (Stage 2, 4) | |
+| 045 Henshoku (Item) | |
+| 033 Boss Intro | |
+| 040 Boss-Yade (Boss) | |
+| 039 Dosukoi-Snow (Stage 5) | |
+| 044 Boss de Ska (The Last Boss) | |
+| 047 Yoh (Ending) | |
+| 046 Game Over | |
+| 034 Unused | |
++ ### [Art]() 

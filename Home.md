@@ -54,4 +54,18 @@ The story is about saving the land from King Scorch, that cursed the protagonist
 | [034 Unused](https://github.com/alexgesti/PROJECT_1/blob/master/AUDIO/Music/10.%23034%20Unused.ogg) | |
 
  ### SFX
+| Effects       | Events that fire them |
+| ------------- | -------------         |
+| #001 Credit   | Content Cell          |
+| #002          | Content Cell          |
+| #003          | Content Cell          |
+| #003          | Content Cell          |
+| #003          | Content Cell          |
+| #003          | Content Cell          |
+| #003          | Content Cell          |
+| #003          | Content Cell          |
+| #003          | Content Cell          |
+| #003          | Content Cell          |
+| #003          | Content Cell          |
+| #003          | Content Cell          |
 + ### [Art]() 

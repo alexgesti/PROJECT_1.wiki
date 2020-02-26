@@ -1,4 +1,4 @@
-### Music
+## Music
 | Name of the track  | Screenshot of the area where it plays |
 | ------------------ | ------------------------------------- |
 | [032 Start](https://github.com/alexgesti/PROJECT_1/blob/master/AUDIO/Music/0.%23032%20Start.ogg)      |                     |

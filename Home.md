@@ -56,16 +56,24 @@ The story is about saving the land from King Scorch, that cursed the protagonist
  ### SFX
 | Effects       | Events that fire them |
 | ------------- | -------------         |
-| #001 Credit   | Content Cell          |
-| #002          | Content Cell          |
-| #003          | Content Cell          |
-| #003          | Content Cell          |
-| #003          | Content Cell          |
-| #003          | Content Cell          |
-| #003          | Content Cell          |
-| #003          | Content Cell          |
-| #003          | Content Cell          |
-| #003          | Content Cell          |
-| #003          | Content Cell          |
-| #003          | Content Cell          |
+| [#001 Credit](https://github.com/alexgesti/PROJECT_1/blob/master/AUDIO/SFX/%23001%20Credit.wav)   | Content Cell          |
+| [#002](https://github.com/alexgesti/PROJECT_1/blob/master/AUDIO/SFX/%23002.wav)          | Content Cell          |
+| [#003](https://github.com/alexgesti/PROJECT_1/blob/master/AUDIO/SFX/%23003.wav)          | Content Cell          |
+| [#004](https://github.com/alexgesti/PROJECT_1/blob/master/AUDIO/SFX/%23004.wav)          | Content Cell          |
+| [#005](https://github.com/alexgesti/PROJECT_1/blob/master/AUDIO/SFX/%23005.wav)          | Content Cell          |
+| [#007](https://github.com/alexgesti/PROJECT_1/blob/master/AUDIO/SFX/%23007.wav)          | Content Cell          |
+| [#008](https://github.com/alexgesti/PROJECT_1/blob/master/AUDIO/SFX/%23008.wav)          | Content Cell          |
+| [#009](https://github.com/alexgesti/PROJECT_1/blob/master/AUDIO/SFX/%23009.wav)          | Content Cell          |
+| [#010](https://github.com/alexgesti/PROJECT_1/blob/master/AUDIO/SFX/%23010.wav)          | Content Cell          |
+| [#011](https://github.com/alexgesti/PROJECT_1/blob/master/AUDIO/SFX/%23011.wav)          | Content Cell          |
+| [#012](https://github.com/alexgesti/PROJECT_1/blob/master/AUDIO/SFX/%23012.wav)          | Content Cell          |
+| [#013](https://github.com/alexgesti/PROJECT_1/blob/master/AUDIO/SFX/%23013.wav)          | Content Cell          |
+| [#016](https://github.com/alexgesti/PROJECT_1/blob/master/AUDIO/SFX/%23016.wav)          | Content Cell          |
+| [#017](https://github.com/alexgesti/PROJECT_1/blob/master/AUDIO/SFX/%23017.wav)          | Content Cell          |
+| [#018](https://github.com/alexgesti/PROJECT_1/blob/master/AUDIO/SFX/%23018.wav)          | Content Cell          |
+| [#019](https://github.com/alexgesti/PROJECT_1/blob/master/AUDIO/SFX/%23019.wav)          | Content Cell          |
+| [#027](https://github.com/alexgesti/PROJECT_1/blob/master/AUDIO/SFX/%23027.wav)          | Content Cell          |
+| [#028](https://github.com/alexgesti/PROJECT_1/blob/master/AUDIO/SFX/%23028.wav)          | Content Cell          |
+| [#029](https://github.com/alexgesti/PROJECT_1/blob/master/AUDIO/SFX/%23029.wav)          | Content Cell          |
+| [#031](https://github.com/alexgesti/PROJECT_1/blob/master/AUDIO/SFX/%23031.wav)          | Content Cell          |
 + ### [Art]() 

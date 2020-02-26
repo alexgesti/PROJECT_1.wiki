@@ -41,7 +41,7 @@ The story is about saving the land from King Scorch, that cursed the protagonist
  ### Music
 | Name of the track  | Screenshot of the area where it plays |
 | ------------------ | ------------------------------------- |
-| [032 Start](https://github.com/alexgesti/PROJECT_1/blob/master/AUDIO/Music/0.%23032%20Start.ogg)      | Content Cell                          |
+| [032 Start](https://github.com/alexgesti/PROJECT_1/blob/master/AUDIO/Music/0.%23032%20Start.ogg)      |                     |
 | [035 Yukidama-Ondo (Stage 1, 3)](https://github.com/alexgesti/PROJECT_1/blob/master/AUDIO/Music/1.%23035%20Yukidama-Ondo%20(Stage%201%2C%203).ogg) | |
 | [036 Yukida-March (Stage 2, 4)](https://github.com/alexgesti/PROJECT_1/blob/master/AUDIO/Music/2.%23036%20Yukida-March%20(Stage%202%2C%204).ogg) | |
 | [045 Henshoku (Item)](https://github.com/alexgesti/PROJECT_1/blob/master/AUDIO/Music/3.%23045%20Henshoku%20(Item).ogg) | |

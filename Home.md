@@ -33,11 +33,8 @@ The story is about saving the land from King Scorch, that cursed the protagonist
 
 ## Sections Index
 
-+ ### [General analysis]()
-+ ### [Design]()
-+ ### [UI]()
-+ ### [Audio](https://github.com/alexgesti/PROJECT_1/wiki/Audio)
-
- 
-
-+ ### [Art]() 
++ ### [General analysis](https://github.com/alexgesti/PROJECT_1/wiki/1.-General-analysis)
++ ### [Design](https://github.com/alexgesti/PROJECT_1/wiki/2.-Design)
++ ### [UI](https://github.com/alexgesti/PROJECT_1/wiki/3.-UI)
++ ### [Audio](https://github.com/alexgesti/PROJECT_1/wiki/4.-Audio)
++ ### [Art](https://github.com/alexgesti/PROJECT_1/wiki/5.-Art) 

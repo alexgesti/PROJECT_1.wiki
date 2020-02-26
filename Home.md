@@ -38,3 +38,5 @@ The story is about saving the land from King Scorch, that cursed the protagonist
 + ### [UI](https://github.com/alexgesti/PROJECT_1/wiki/3.-UI)
 + ### [Audio](https://github.com/alexgesti/PROJECT_1/wiki/4.-Audio)
 + ### [Art](https://github.com/alexgesti/PROJECT_1/wiki/5.-Art) 
+
+> We don't own any of the information or images of this wiki. Snow Bros.: Nick & Tom and all of the content used for the wiki is property of Toaplan. Every piece of content is used and can be used by anyone for non-commercial projects.

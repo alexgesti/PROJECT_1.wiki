@@ -13,7 +13,7 @@ The story is about saving the land from King Scorch, that cursed the protagonist
 
 ## Team Members
 
-![Grupo](https://github.com/alexgesti/PROJECT_1/blob/master/PHOTOS/Home/Photo_Group.jpg)
+![Grupo](https://github.com/alexgesti/PROJECT_1/blob/master/PHOTOS/Home/Photo_Group_2.jpg)
 
 ### Alex Gesti 
 + Managment/Code/Art/Audio.

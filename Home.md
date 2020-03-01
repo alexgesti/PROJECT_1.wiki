@@ -9,11 +9,11 @@ _The Crossing logo_
 The game is about throwing snow to them until they turn into a snowball and pushing it to kill the enemies. The game allows up to two players.
 The story is about saving the land from King Scorch, that cursed the protagonists and turn them into snowmen, and captured the princess twins Teri and Tina.
 
-![ScreenShot_1](https://github.com/alexgesti/PROJECT_1/blob/master/PHOTOS/ScreenShot_1.jpg) ![ScreenShot_2](https://github.com/alexgesti/PROJECT_1/blob/master/PHOTOS/ScreenShot_2.jpg)
+![ScreenShot_1](https://github.com/alexgesti/PROJECT_1/blob/master/PHOTOS/Home/ScreenShot_1.jpg) ![ScreenShot_2](https://github.com/alexgesti/PROJECT_1/blob/master/PHOTOS/Home/ScreenShot_2.jpg)
 
 ## Team Members
 
-![Grupo]()
+![Grupo](https://github.com/alexgesti/PROJECT_1/blob/master/PHOTOS/Home/Photo_Group.jpg)
 
 ### Alex Gesti 
 + Managment/Code/Art/Audio.

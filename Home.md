@@ -1,6 +1,6 @@
 # The Crossing Project 1: Snow Bros.: Nick & Tom
 
-![Logo]()
+![Logo](https://github.com/alexgesti/PROJECT_1/blob/master/PHOTOS/Icon.png)
 
 _The Crossing logo_
 
